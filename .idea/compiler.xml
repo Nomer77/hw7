@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="25" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="hw7.homework-orm-10" options="-parameters" />
+      <module name="hw7.homework-orm-10.main" options="-parameters" />
+      <module name="hw7.homework-orm-10.test" options="-parameters" />
+      <module name="hw7.homework-orm-6" options="-parameters" />
+      <module name="hw7.homework-orm-6.main" options="-parameters" />
+      <module name="hw7.homework-orm-6.test" options="-parameters" />
+      <module name="hw7.homework-orm-8" options="-parameters" />
+      <module name="hw7.homework-orm-8.main" options="-parameters" />
+      <module name="hw7.homework-orm-8.test" options="-parameters" />
+      <module name="hw7.homework-orm-9" options="-parameters" />
+      <module name="hw7.homework-orm-9.main" options="-parameters" />
+      <module name="hw7.homework-orm-9.test" options="-parameters" />
+      <module name="hw7.orm" options="-parameters" />
+      <module name="hw7.orm.main" options="-parameters" />
+      <module name="hw7.orm.test" options="-parameters" />
+    </option>
+  </component>
+</project>
